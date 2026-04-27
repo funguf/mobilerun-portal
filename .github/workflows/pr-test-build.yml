@@ -3,6 +3,11 @@ name: "PR Test Build"
 on:
   pull_request:
     types: [opened, synchronize, reopened]
+  push:
+    branches:
+      - 'fix/**'
+      - 'feat/**'
+  workflow_dispatch:
 
 jobs:
   build:
